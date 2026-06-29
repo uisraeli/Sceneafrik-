@@ -1,0 +1,6 @@
+{
+  "name": "Loan Manager",
+  "description": "Secure Personal Loan Management App to track loans, payments, and interest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
